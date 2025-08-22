@@ -8,6 +8,7 @@
 html {
     height: 100%;
     font-size: 62.5%;
+    font-family: 'Outfit', sans-serif;
 }
 
 body {
@@ -24,12 +25,30 @@ body {
     width: 250px;
     border: 1px solid hsl(0, 0%, 100%);
     border-radius: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .wrapper .qr-code {
     width: 100%;
-    object-fit: contain;
+    object-fit: contain; /* no point since the img is a square */
     border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.wrapper h1 {
+    color: hsl(218, 44%, 22%);
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.wrapper p {
+    color: hsl(216, 15%, 48%);
+    font-size: 1.3rem;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 15px;
 }
 
 
